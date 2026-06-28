@@ -1,0 +1,34 @@
+VERSION 11/29/2025 1:05:01 PM
+FIG #C:\Users\anmol\Desktop\Microwind 3.1 Full\Projects\inverter.MSK
+BB(7,-6,31,49)
+SIMU #5.00
+REC(7,27,24,22,NW)
+REC(20,33,5,10,DP)
+REC(13,33,5,10,DP)
+REC(20,-2,5,10,DN)
+REC(13,-2,5,10,DN)
+REC(22,-1,2,2,CO)
+REC(22,34,2,2,CO)
+REC(22,40,2,2,CO)
+REC(14,5,2,2,CO)
+REC(14,34,2,2,CO)
+REC(14,-1,2,2,CO)
+REC(14,40,2,2,CO)
+REC(22,5,2,2,CO)
+REC(18,-5,2,51,PO)
+REC(13,33,4,14,ME)
+REC(13,-6,4,14,ME)
+REC(21,-2,4,45,ME)
+REC(18,33,2,10,DP)
+REC(18,-2,2,10,DN)
+TITLE 15 46  #Vdd
+$1 1000 0 
+TITLE 15 -5  #Vss
+$0 1000 0 
+TITLE 19 19  #Vin
+$c 1000 0 0.1900 0.2000 0.3900 0.4000 
+TITLE 24 19  #Vout
+$v 1000 0 
+TITLE 9 31  #Vdd
+$1 1000 0 
+FFIG C:\Users\anmol\Desktop\Microwind 3.1 Full\Projects\inverter.MSK
